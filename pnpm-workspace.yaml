@@ -13,3 +13,5 @@ minimumReleaseAgeExclude:
   - '@oxfmt/*'
   - 'oxlint-tsgolint'
   - 'tsrs'
+overrides:
+  ws: 8.23.1
